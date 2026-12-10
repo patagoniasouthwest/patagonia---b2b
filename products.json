@@ -1,0 +1,570 @@
+[
+  {
+    "id": "cuchillo-trenzado-bicolor",
+    "cat": "cuchillos",
+    "name": "Cuchillo criollo trenzado bicolor",
+    "desc": "Mango de cuero crudo trenzado en dos tonos, con apliques de alpaca. Hoja de acero inoxidable marca DAGGER.",
+    "longDesc": "Cuchillo de hoja inoxidable y mango de cuero crudo trenzado a mano en dos tonos. Los apliques de alpaca cierran el mango en ambos extremos.\n\nEs una pieza de taller: el trenzado y las terminaciones pueden variar levemente de una unidad a otra.\n\nHoja de acero inoxidable marca DAGGER.",
+    "price": 64900,
+    "wholesale": 37999,
+    "stock": 50,
+    "img": "./assets/cuchillo-trenzado-bicolor.jpg",
+    "images": [
+      "./assets/cuchillo-trenzado-bicolor.jpg"
+    ],
+    "specs": [
+      [
+        "Hoja",
+        "Acero inoxidable marca DAGGER"
+      ],
+      [
+        "Mango",
+        "Cuero crudo trenzado en dos tonos"
+      ],
+      [
+        "Punteras",
+        "Alpaca"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ],
+      [
+        "Cuidado",
+        "Secar después de usar y no humedecer cabo."
+      ]
+    ],
+    "family": "cuchillo-trenzado"
+  },
+  {
+    "id": "cuchillo-trenzado-claro",
+    "cat": "cuchillos",
+    "name": "Cuchillo criollo trenzado claro",
+    "desc": "Mango de cuero crudo claro, trenzado a mano y terminado con alpaca. Hoja de acero inoxidable marca DAGGER.",
+    "longDesc": "Cuchillo con hoja de acero inoxidable y mango de cuero crudo claro, trenzado a mano. Las punteras de alpaca cierran el mango y acompañan el tono del cuero.\n\nCada unidad se trabaja de forma individual, por lo que el trenzado puede variar levemente.\n\nHoja de acero inoxidable marca DAGGER.",
+    "price": 64900,
+    "wholesale": 37999,
+    "stock": 50,
+    "img": "./assets/cuchillo-trenzado-claro.jpg",
+    "images": [
+      "./assets/cuchillo-trenzado-claro.jpg"
+    ],
+    "specs": [
+      [
+        "Hoja",
+        "Acero inoxidable marca DAGGER"
+      ],
+      [
+        "Mango",
+        "Cuero crudo claro trenzado"
+      ],
+      [
+        "Punteras",
+        "Alpaca"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ],
+      [
+        "Cuidado",
+        "Secar después de usar y no humedecer prolongadamente."
+      ]
+    ],
+    "family": "cuchillo-trenzado"
+  },
+  {
+    "id": "cuchillo-casquillo",
+    "cat": "cuchillos",
+    "name": "Cuchillo criollo cabo de bala 7.62",
+    "desc": "Mango de casquillo de bala legítimo calibre 7.62 y hoja inoxidable. Hoja de acero inoxidable marca DAGGER.",
+    "longDesc": "Cuchillo de colección con hoja inoxidable y un mango distinto: un casquillo de bala legítimo trabajado como empuñadura. Una pieza con carácter, pensada para quien busca algo fuera de lo común.\n\nHoja de acero inoxidable marca DAGGER.",
+    "price": 79900,
+    "wholesale": 41999,
+    "stock": 50,
+    "img": "./assets/cuchillo-casquillo.jpg",
+    "images": [
+      "./assets/cuchillo-casquillo.jpg"
+    ],
+    "specs": [
+      [
+        "Hoja",
+        "Acero inoxidable marca DAGGER"
+      ],
+      [
+        "Mango",
+        "Casquillo de bala legítimo, calibre 7.62"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ],
+      [
+        "Cuidado",
+        "Mantenerlo en un lugar limpio y seco."
+      ]
+    ]
+  },
+  {
+    "id": "mate-cuero-bordo",
+    "cat": "mates",
+    "name": "Mate imperial bordó con virola de alpaca",
+    "desc": "Mate de cuero bordó con virola de alpaca cincelada a mano.",
+    "longDesc": "Mate de cuero bordó con virola de alpaca cincelada a mano.\n\nLos diseños de virola pueden variar.",
+    "price": 38000,
+    "wholesale": 24200,
+    "stock": 50,
+    "img": "./assets/mate-cuero-bordo.jpg",
+    "images": [
+      "./assets/mate-cuero-bordo.jpg"
+    ],
+    "specs": [
+      [
+        "Cuerpo",
+        "Cuero legítimo"
+      ],
+      [
+        "Color",
+        "Bordó"
+      ],
+      [
+        "Interior",
+        "Calabaza entrerriana"
+      ],
+      [
+        "Virola",
+        "Alpaca grabada"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ],
+    "family": "mate-imperial",
+    "archived": true
+  },
+  {
+    "id": "mate-cuero-negro",
+    "cat": "mates",
+    "name": "Mate imperial negro con virola de alpaca",
+    "desc": "Mate de cuero negro con virola de alpaca cincelada a mano.",
+    "longDesc": "Mate de cuero negro con virola de alpaca cincelada a mano.\n\nLos diseños de virola pueden variar.",
+    "price": 38000,
+    "wholesale": 24200,
+    "stock": 50,
+    "img": "./assets/mate-cuero-negro.jpg",
+    "images": [
+      "./assets/mate-cuero-negro.jpg"
+    ],
+    "specs": [
+      [
+        "Cuerpo",
+        "Cuero oscuro"
+      ],
+      [
+        "Color",
+        "Negro"
+      ],
+      [
+        "Interior",
+        "Calabaza entrerriana"
+      ],
+      [
+        "Virola",
+        "Alpaca grabada"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ],
+    "family": "mate-imperial",
+    "archived": true
+  },
+  {
+    "id": "mate-calabaza-cuero",
+    "cat": "mates",
+    "name": "Mate rústico con base de cuero crudo",
+    "desc": "Boca ancha, terminación natural y base de cuero cosida con tientos.",
+    "longDesc": "Mate de terminación natural y boca ancha, abrazado por una base de cuero. Una pieza sencilla y rústica, de las que se usan todos los días y duran toda la vida.",
+    "price": 35000,
+    "wholesale": 13500,
+    "stock": 50,
+    "img": "./assets/mate-calabaza-cuero.jpg",
+    "images": [
+      "./assets/mate-calabaza-cuero.jpg"
+    ],
+    "specs": [
+      [
+        "Boca",
+        "Ancha"
+      ],
+      [
+        "Terminación",
+        "Natural"
+      ],
+      [
+        "Base",
+        "Cuero crudo"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ]
+  },
+  {
+    "id": "bombilla-cincelada",
+    "cat": "bombillas",
+    "name": "Bombilla cincelada de pico plano",
+    "desc": "Bombilla de alpaca pulida y cincelada. Boquilla de bronce. Filtro cuchara. Soldadura de plata (30%).",
+    "longDesc": "Diseñada para resistir el uso diario e intensivo sin perder su integridad. La combinación de alpaca y bronce evita que la pieza se deforme o transfiera el calor a los labios.",
+    "price": 38500,
+    "wholesale": 22199,
+    "stock": 50,
+    "img": "./assets/bombilla-cincelada.jpg",
+    "images": [
+      "./assets/bombilla-cincelada.jpg",
+      "./assets/bombillas-par.jpg",
+      "./assets/bombilla-detalle.jpg"
+    ],
+    "specs": [
+      [
+        "Caño",
+        "Alpaca cincelada"
+      ],
+      [
+        "Pico",
+        "Plano de bronce"
+      ],
+      [
+        "Filtro",
+        "Tipo cuchara"
+      ],
+      [
+        "Terminación",
+        "Pulido"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ],
+    "archived": true
+  },
+  {
+    "id": "mate-algarrobo",
+    "cat": "mates",
+    "name": "Mate ranchero de algarrobo",
+    "desc": "Mate ranchero de algarrobo, hecho a mano en la Patagonia.",
+    "longDesc": "Mate ranchero tallado en madera de algarrobo. Cada pieza es única: las vetas y el tono cambian de una a otra.",
+    "price": 32900,
+    "wholesale": 13500,
+    "stock": 50,
+    "img": "./assets/ranchero-algarrobo-2.jpg",
+    "images": [
+      "./assets/ranchero-algarrobo-2.jpg"
+    ],
+    "specs": [
+      [
+        "Material",
+        "Algarrobo"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ],
+    "production": "1 semana",
+    "family": "mate-ranchero-algarrobo"
+  },
+  {
+    "id": "mate-algarrobo-pintado",
+    "cat": "mates",
+    "name": "Mate ranchero de algarrobo pintado",
+    "desc": "Mate ranchero de algarrobo pintado a mano, con el Sol de Mayo y franjas celestes y blancas.",
+    "longDesc": "Mate ranchero tallado en madera de algarrobo y pintado a mano con el Sol de Mayo y las franjas celestes y blancas. Cada pieza es única.",
+    "price": null,
+    "wholesale": 18999,
+    "stock": 50,
+    "img": "./assets/ranchero-algarrobo-pintado.jpg",
+    "images": [
+      "./assets/ranchero-algarrobo-pintado.jpg"
+    ],
+    "specs": [
+      [
+        "Material",
+        "Algarrobo"
+      ],
+      [
+        "Terminación",
+        "Pintado a mano"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ],
+    "production": "1 semana",
+    "family": "mate-ranchero-algarrobo",
+    "archived": true
+  },
+  {
+    "id": "mate-corazon-blanco",
+    "cat": "mates",
+    "name": "Mate corazón blanco",
+    "desc": "Mate de madera con forma de corazón y terminación pintada en blanco.",
+    "longDesc": "Mate de madera con forma de corazón, pintado en blanco. Cada pieza es única.",
+    "price": 31000,
+    "wholesale": 18999,
+    "stock": 50,
+    "production": "1 semana",
+    "img": "./assets/mate-corazon-blanco.jpg",
+    "images": [
+      "./assets/mate-corazon-blanco.jpg"
+    ],
+    "specs": [
+      [
+        "Material",
+        "Madera"
+      ],
+      [
+        "Terminación",
+        "Pintado en blanco"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ],
+    "family": "mate-corazon",
+    "archived": true
+  },
+  {
+    "id": "mate-corazon-rosa",
+    "cat": "mates",
+    "name": "Mate corazón rosa",
+    "desc": "Mate de madera con forma de corazón y terminación pintada en rosa.",
+    "longDesc": "Mate de madera con forma de corazón, pintado en rosa. Cada pieza es única.",
+    "price": 31000,
+    "wholesale": 18999,
+    "stock": 50,
+    "production": "1 semana",
+    "img": "./assets/mate-corazon-rosa.jpg",
+    "images": [
+      "./assets/mate-corazon-rosa.jpg"
+    ],
+    "specs": [
+      [
+        "Material",
+        "Madera"
+      ],
+      [
+        "Terminación",
+        "Pintado en rosa"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ],
+    "family": "mate-corazon",
+    "archived": true
+  },
+  {
+    "id": "mate-algarrobo-virola",
+    "cat": "mates",
+    "name": "Mate de algarrobo con virola",
+    "desc": "Mate de algarrobo con virola grabada en metal plateado.",
+    "longDesc": "Mate de algarrobo con virola grabada en metal plateado. Cada pieza es única: las vetas de la madera cambian de una a otra.",
+    "price": 39000,
+    "wholesale": 19999,
+    "stock": 50,
+    "production": "1 semana",
+    "img": "./assets/mate-algarrobo-virola-2.jpg",
+    "images": [
+      "./assets/mate-algarrobo-virola-2.jpg"
+    ],
+    "specs": [
+      [
+        "Material",
+        "Algarrobo"
+      ],
+      [
+        "Virola",
+        "Metal grabado"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ],
+    "archived": true
+  },
+  {
+    "id": "cuchillo-alpaca-tandil",
+    "cat": "cuchillos",
+    "name": "Cuchillo alpaca Coirón",
+    "desc": "Cuchillo con mango de alpaca grabada y virolas de bronce. Hoja de acero inoxidable marca DAGGER.",
+    "longDesc": "Cuchillo con hoja de acero y mango de alpaca grabada, con virolas de bronce en los extremos.\n\nHoja de acero inoxidable marca DAGGER.",
+    "price": 119900,
+    "wholesale": 72000,
+    "stock": 50,
+    "img": "./assets/cuchillo-alpaca-tandil.jpg",
+    "images": [
+      "./assets/cuchillo-alpaca-tandil.jpg"
+    ],
+    "specs": [
+      [
+        "Hoja",
+        "Acero inoxidable marca DAGGER"
+      ],
+      [
+        "Mango",
+        "Alpaca grabada"
+      ],
+      [
+        "Virolas",
+        "Bronce"
+      ]
+    ]
+  },
+  {
+    "cat": "materas",
+    "desc": "Matera de gamuza premium con yerbera y azucarera incluidas.",
+    "longDesc": "Matera de gamuza premium con bolsillos con cierre y correa regulable. Incluye yerbera y azucarera.",
+    "price": 79900,
+    "wholesale": 29990,
+    "stock": 50,
+    "archived": false,
+    "group": "matera-gamuza",
+    "specs": [
+      [
+        "Material",
+        "Gamuza premium"
+      ],
+      [
+        "Color",
+        "Marrón"
+      ],
+      [
+        "Incluye",
+        "Matera, yerbera y azucarera"
+      ],
+      [
+        "Correa",
+        "Regulable"
+      ]
+    ],
+    "id": "matera-gamuza-marron",
+    "name": "Matera + yerbera de gamuza premium Marrón",
+    "color": "#5a3a2b",
+    "img": "./assets/matera_marron__sujeta_por_mujer.jpeg",
+    "images": [
+      "./assets/matera_marron__sujeta_por_mujer.jpeg",
+      "./assets/matera_y_yerberas_sobre_mesa.jpeg"
+    ]
+  },
+  {
+    "cat": "materas",
+    "desc": "Matera de gamuza premium con yerbera y azucarera incluidas.",
+    "longDesc": "Matera de gamuza premium con bolsillos con cierre y correa regulable. Incluye yerbera y azucarera.",
+    "price": 79900,
+    "wholesale": 29990,
+    "stock": 50,
+    "archived": false,
+    "group": "matera-gamuza",
+    "specs": [
+      [
+        "Material",
+        "Gamuza premium"
+      ],
+      [
+        "Color",
+        "Negro"
+      ],
+      [
+        "Incluye",
+        "Matera, yerbera y azucarera"
+      ],
+      [
+        "Correa",
+        "Regulable"
+      ]
+    ],
+    "id": "matera-gamuza-negro",
+    "name": "Matera + yerbera de gamuza premium Negro",
+    "color": "#1c1c1e",
+    "img": "./assets/materanegra_sujeta_por_mujer.jpeg",
+    "images": [
+      "./assets/materanegra_sujeta_por_mujer.jpeg",
+      "./assets/materanegra_1.jpeg"
+    ]
+  },
+  {
+    "id": "bombilla-pico-de-rey",
+    "cat": "bombillas",
+    "name": "Bombilla pico de rey, bronce y alpaca soldadas con plata al 30%",
+    "desc": "Bombilla de pico de rey, con bronce y alpaca soldados con plata al 30%.",
+    "longDesc": "Bombilla de pico de rey, con bronce y alpaca soldados con plata al 30%.",
+    "price": 49900,
+    "wholesale": 25000,
+    "stock": 50,
+    "archived": false,
+    "production": "5 días",
+    "minUnits": 5,
+    "img": "./assets/bombilla_de_frente.jpeg",
+    "images": [
+      "./assets/bombilla_de_frente.jpeg",
+      "./assets/bombilla_de_costado.jpeg"
+    ],
+    "specs": [
+      [
+        "Pico",
+        "De rey"
+      ],
+      [
+        "Materiales",
+        "Bronce y alpaca"
+      ],
+      [
+        "Soldadura",
+        "Plata al 30%"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ]
+  },
+  {
+    "id": "mate-algarrobo-pintado-blanco",
+    "cat": "mates",
+    "name": "Mate de algarrobo pintado blanco",
+    "desc": "Mate de algarrobo pintado en blanco, con detalle de madera natural.",
+    "longDesc": "Mate de algarrobo pintado en blanco, con detalle de madera natural. Cada pieza es única.",
+    "price": 42000,
+    "wholesale": 17500,
+    "stock": 50,
+    "archived": false,
+    "production": "1 semana",
+    "img": "./assets/mate_algarrobo_pintado_blanco.jpeg",
+    "images": [
+      "./assets/mate_algarrobo_pintado_blanco.jpeg"
+    ],
+    "specs": [
+      [
+        "Material",
+        "Algarrobo"
+      ],
+      [
+        "Terminación",
+        "Pintado en blanco"
+      ],
+      [
+        "Hechura",
+        "Artesanal, en la Patagonia"
+      ]
+    ]
+  }
+]
